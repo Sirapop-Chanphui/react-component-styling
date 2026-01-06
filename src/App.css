@@ -39,3 +39,28 @@
 .read-the-docs {
   color: #888;
 }
+
+.button-components-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.alert-components-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.alert-components-text-section {
+  font-size: 20px;
+  font-weight: 700;
+  color: #444444;
+  font-family: 'Kanit', sans-serif;
+}
